@@ -1,0 +1,145 @@
+figure,case,technology,model_code,scenario,published_size,published_npw_million_approx,calculated_npw_million,npw_difference_million,published_pbp_years,calculated_pbp_years
+13,Small - dairy,Fuel cell,1.0,No carbon pricing,1.0,-0.05,0.08626484559560972,0.13626484559560972,,4.614792905912813
+13,Small - dairy,Fuel cell,1.0,Carbon pricing,1.0,0.02,0.17940238994498559,0.1594023899449856,,3.929610718528707
+13,Small - dairy,Fuel cell,1.0,Carbon price repealed,1.0,-0.08,0.12731925420749657,0.20731925420749658,,4.280919238761097
+13,Small - dairy,Fuel cell,3.0,No carbon pricing,12.0,0.03,-0.30641027497568846,-0.33641027497568843,9.2,
+13,Small - dairy,Fuel cell,3.0,Carbon pricing,13.0,0.1,-0.22403450028384114,-0.3240345002838412,7.9,
+13,Small - dairy,Fuel cell,3.0,Carbon price repealed,12.0,0.01,-0.2568727848294261,-0.2668727848294261,9.8,
+13,Small - dairy,Fuel cell,4.0,No carbon pricing,1.0,-0.4,-0.6749330015778903,-0.27493300157789025,,
+13,Small - dairy,Fuel cell,4.0,Carbon pricing,1.0,-0.35,-0.579448038139032,-0.22944803813903203,,
+13,Small - dairy,Fuel cell,4.0,Carbon price repealed,1.0,-0.45,-0.6081686511621194,-0.15816865116211937,,
+13,Small - dairy,Fuel cell,6.0,No carbon pricing,1.0,-1.2,-1.0778288565567364,0.12217114344326352,,
+13,Small - dairy,Fuel cell,6.0,Carbon pricing,1.0,-1.15,-0.9619452520085618,0.18805474799143806,,
+13,Small - dairy,Fuel cell,6.0,Carbon price repealed,1.0,-1.25,-0.9765195572796496,0.27348044272035044,,
+13,Small - dairy,Fuel cell,9.0,No carbon pricing,23.0,-0.5,-0.35775963909120245,0.14224036090879755,,
+13,Small - dairy,Fuel cell,9.0,Carbon pricing,23.0,-0.47,-0.2880877663860409,0.18191223361395908,,
+13,Small - dairy,Fuel cell,9.0,Carbon price repealed,20.0,-0.55,-0.3071610499997925,0.24283895000020755,,
+13,Small - dairy,Fuel cell,10.0,No carbon pricing,1.0,-0.5,-0.37808655892654214,0.12191344107345786,,
+13,Small - dairy,Fuel cell,10.0,Carbon pricing,1.0,-0.47,-0.31752631311459073,0.15247368688540924,,
+13,Small - dairy,Fuel cell,10.0,Carbon price repealed,1.0,-0.55,-0.3171564381475357,0.23284356185246435,,
+13,Small - dairy,Fuel cell,11.0,No carbon pricing,1.0,-0.95,-0.8096933189248356,0.1403066810751643,,
+13,Small - dairy,Fuel cell,11.0,Carbon pricing,1.0,-0.92,-0.7224968732844124,0.19750312671558767,,
+13,Small - dairy,Fuel cell,11.0,Carbon price repealed,1.0,-1.0,-0.7180118250084156,0.28198817499158435,,
+15,Medium - library,Fuel cell,1.0,No carbon pricing,7.0,0.2,0.8839596015423015,0.6839596015423015,,4.306074838463196
+15,Medium - library,Fuel cell,1.0,Carbon pricing,7.0,0.65,1.5325212681377176,0.8825212681377176,,3.7129975818135064
+15,Medium - library,Fuel cell,1.0,Carbon price repealed,7.0,0.0,1.1471123219095594,1.1471123219095594,,4.043657494494012
+15,Medium - library,Fuel cell,2.0,No carbon pricing,1.0,-1.1,-0.6240704052137683,0.47592959478623176,,6.8311292366445056
+15,Medium - library,Fuel cell,2.0,Carbon pricing,1.0,-0.8,0.040121683540384055,0.8401216835403841,,5.749200200521191
+15,Medium - library,Fuel cell,2.0,Carbon price repealed,1.0,-1.3,-0.3677678656323168,0.9322321343676833,,6.359743855327608
+15,Medium - library,Fuel cell,3.0,No carbon pricing,75.0,0.7,-1.9639006067514566,-2.6639006067514566,7.7,
+15,Medium - library,Fuel cell,3.0,Carbon pricing,76.0,1.2,-1.397413334956951,-2.597413334956951,6.7,
+15,Medium - library,Fuel cell,3.0,Carbon price repealed,75.0,0.5,-1.5661307640414157,-2.0661307640414157,8.2,
+15,Medium - library,Fuel cell,4.0,No carbon pricing,4.0,0.6,-1.8592425551889111,-2.459242555188911,,
+15,Medium - library,Fuel cell,4.0,Carbon pricing,4.0,1.1,-1.3061280736875558,-2.406128073687556,,9.557585058891945
+15,Medium - library,Fuel cell,4.0,Carbon price repealed,4.0,0.4,-1.471101280989379,-1.8711012809893792,,
+15,Medium - library,Fuel cell,6.0,No carbon pricing,3.0,-1.9,-1.225467321145332,0.6745326788546679,,
+15,Medium - library,Fuel cell,6.0,Carbon pricing,3.0,-1.6,-0.6253257119846911,0.974674288015309,,6.9181817273321204
+15,Medium - library,Fuel cell,6.0,Carbon price repealed,3.0,-2.1,-0.8449043091576164,1.2550956908423836,,7.806070862406056
+15,Medium - library,Fuel cell,7.0,No carbon pricing,1.0,-2.9,-2.2415009753067308,0.6584990246932692,,
+15,Medium - library,Fuel cell,7.0,Carbon pricing,1.0,-2.6,-1.6385260525081786,0.9614739474918215,,
+15,Medium - library,Fuel cell,7.0,Carbon price repealed,1.0,-3.1,-1.8882440740791986,1.2117559259208015,,
+15,Medium - library,Fuel cell,8.0,No carbon pricing,2.0,-3.3,-3.549930057722437,-0.24993005772243704,,
+15,Medium - library,Fuel cell,8.0,Carbon pricing,2.0,-3.0,-3.0343745947076015,-0.034374594707601513,,
+15,Medium - library,Fuel cell,8.0,Carbon price repealed,2.0,-3.5,-2.9610170140609426,0.5389829859390574,,
+15,Medium - library,Fuel cell,9.0,No carbon pricing,133.0,-2.8,-1.9762397701862997,0.8237602298137001,,
+15,Medium - library,Fuel cell,9.0,Carbon pricing,133.0,-2.6,-1.5063452796688166,1.0936547203311835,,
+15,Medium - library,Fuel cell,9.0,Carbon price repealed,133.0,-3.0,-1.5176844937900718,1.4823155062099282,,
+15,Medium - library,Fuel cell,10.0,No carbon pricing,7.0,-0.5,0.2750438843697813,0.7750438843697813,,5.007529074192995
+15,Medium - library,Fuel cell,10.0,Carbon pricing,7.0,-0.25,0.8800641155729126,1.1300641155729125,,4.217875642324046
+15,Medium - library,Fuel cell,10.0,Carbon price repealed,7.0,-0.6,0.5742430396192889,1.1742430396192889,,4.579452284406807
+15,Medium - library,Fuel cell,11.0,No carbon pricing,3.0,-3.4,-2.4138316268051736,0.9861683731948263,,
+15,Medium - library,Fuel cell,11.0,Carbon pricing,3.0,-3.2,-2.0459300590826897,1.1540699409173105,,
+15,Medium - library,Fuel cell,11.0,Carbon price repealed,3.0,-3.6,-1.998489179078087,1.601510820921913,,
+17,Large - mixed-use complex,Fuel cell,1.0,No carbon pricing,143.0,-15.0,1.2480907565342114,16.24809075653421,,5.24391981587978
+17,Large - mixed-use complex,Fuel cell,1.0,Carbon pricing,146.0,-8.0,14.848780869401011,22.84878086940101,,4.362640985089357
+17,Large - mixed-use complex,Fuel cell,1.0,Carbon price repealed,143.0,-18.0,9.566360547771968,27.566360547771968,,4.637354714435652
+17,Large - mixed-use complex,Fuel cell,2.0,No carbon pricing,16.0,-35.0,-18.949205842843238,16.050794157156762,,7.791805175059295
+17,Large - mixed-use complex,Fuel cell,2.0,Carbon pricing,17.0,-28.0,-6.072755377205717,21.927244622794284,,5.959764145201827
+17,Large - mixed-use complex,Fuel cell,2.0,Carbon price repealed,16.0,-40.0,-9.581340986922456,30.418659013077544,,6.294428262614758
+17,Large - mixed-use complex,Fuel cell,3.0,No carbon pricing,1736.0,10.0,-42.27931526585922,-52.27931526585922,8.4,
+17,Large - mixed-use complex,Fuel cell,3.0,Carbon pricing,1739.0,23.0,-30.5024183837929,-53.5024183837929,7.2,
+17,Large - mixed-use complex,Fuel cell,3.0,Carbon price repealed,1736.0,4.0,-34.23072488065633,-38.23072488065633,8.8,
+17,Large - mixed-use complex,Fuel cell,4.0,No carbon pricing,87.0,10.0,-45.54507175650205,-55.54507175650205,,
+17,Large - mixed-use complex,Fuel cell,4.0,Carbon pricing,88.0,22.0,-33.669750343627406,-55.669750343627406,,
+17,Large - mixed-use complex,Fuel cell,4.0,Carbon price repealed,87.0,5.0,-37.08562075554418,-42.08562075554418,,
+17,Large - mixed-use complex,Fuel cell,6.0,No carbon pricing,59.0,-60.0,-41.51786300933016,18.482136990669837,,
+17,Large - mixed-use complex,Fuel cell,6.0,Carbon pricing,59.0,-57.0,-29.98765680261398,27.01234319738602,,
+17,Large - mixed-use complex,Fuel cell,6.0,Carbon price repealed,59.0,-64.0,-32.16275776934685,31.837242230653153,,
+17,Large - mixed-use complex,Fuel cell,7.0,No carbon pricing,15.0,-60.0,-43.500372491491625,16.499627508508375,,
+17,Large - mixed-use complex,Fuel cell,7.0,Carbon pricing,15.0,-58.0,-31.84680870391196,26.15319129608804,,
+17,Large - mixed-use complex,Fuel cell,7.0,Carbon price repealed,15.0,-65.0,-33.93893386784494,31.061066132155062,,
+17,Large - mixed-use complex,Fuel cell,8.0,No carbon pricing,40.0,-88.0,-78.43472191478733,9.565278085212668,,
+17,Large - mixed-use complex,Fuel cell,8.0,Carbon pricing,40.0,-85.0,-66.74592447270226,18.254075527297744,,
+17,Large - mixed-use complex,Fuel cell,8.0,Carbon price repealed,40.0,-92.0,-64.5029116919179,27.4970883080821,,
+17,Large - mixed-use complex,Fuel cell,9.0,No carbon pricing,3282.0,-68.0,-46.494235534736895,21.505764465263105,,
+17,Large - mixed-use complex,Fuel cell,9.0,Carbon pricing,3282.0,-65.0,-35.78654236862423,29.213457631375768,,
+17,Large - mixed-use complex,Fuel cell,9.0,Carbon price repealed,3280.0,-72.0,-36.815920504783044,35.184079495216956,,
+17,Large - mixed-use complex,Fuel cell,10.0,No carbon pricing,173.0,-42.0,-23.411421653431447,18.588578346568553,,8.811648843954895
+17,Large - mixed-use complex,Fuel cell,10.0,Carbon pricing,174.0,-38.0,-9.577446281250394,28.422553718749604,,6.325363089652283
+17,Large - mixed-use complex,Fuel cell,10.0,Carbon price repealed,173.0,-47.0,-14.02575925163375,32.97424074836625,,6.903027853512189
+17,Large - mixed-use complex,Fuel cell,11.0,No carbon pricing,81.0,-68.0,-46.664375347725226,21.335624652274774,,
+17,Large - mixed-use complex,Fuel cell,11.0,Carbon pricing,82.0,-65.0,-36.342480593165725,28.657519406834275,,
+17,Large - mixed-use complex,Fuel cell,11.0,Carbon price repealed,81.0,-72.0,-37.117221994052535,34.882778005947465,,
+14,Small - dairy,Microturbine,1.0,No carbon pricing,4.0,-0.77,-0.4801771790038518,0.2898228209961482,,
+14,Small - dairy,Microturbine,1.0,Carbon pricing,4.0,-0.76,-0.4310134338081559,0.32898656619184413,,
+14,Small - dairy,Microturbine,1.0,Carbon price repealed,4.0,-0.78,-0.3674311037001862,0.4125688962998138,,
+14,Small - dairy,Microturbine,2.0,No carbon pricing,2.0,-0.47,-0.21792769369780737,0.2520723063021926,,
+14,Small - dairy,Microturbine,2.0,Carbon pricing,2.0,-0.45,-0.1548824842410626,0.2951175157589374,,
+14,Small - dairy,Microturbine,2.0,Carbon price repealed,2.0,-0.48,-0.1194179603171781,0.3605820396828219,,
+14,Small - dairy,Microturbine,3.0,No carbon pricing,1.0,-0.49,-0.21520375217431206,0.2747962478256879,,
+14,Small - dairy,Microturbine,3.0,Carbon pricing,1.0,-0.48,-0.1699462317565398,0.3100537682434602,,
+14,Small - dairy,Microturbine,3.0,Carbon price repealed,1.0,-0.5,-0.13720793150731989,0.3627920684926801,,
+14,Small - dairy,Microturbine,4.0,No carbon pricing,1.0,-0.52,-0.2751259938580241,0.2448740061419759,,
+14,Small - dairy,Microturbine,4.0,Carbon pricing,1.0,-0.51,-0.2324269470660663,0.27757305293393375,,
+14,Small - dairy,Microturbine,4.0,Carbon price repealed,1.0,-0.54,-0.19223552383814668,0.34776447616185335,,
+14,Small - dairy,Microturbine,5.0,No carbon pricing,1.0,-0.28,-0.06588862890079077,0.21411137109920925,,
+14,Small - dairy,Microturbine,5.0,Carbon pricing,1.0,-0.23,0.013265494693246322,0.24326549469324632,,5.326839568859805
+14,Small - dairy,Microturbine,5.0,Carbon price repealed,1.0,-0.29,0.030307635570292157,0.3203076355702921,,4.780166896155414
+14,Small - dairy,Microturbine,6.0,No carbon pricing,1.0,-0.68,-0.4636762259782431,0.21632377402175695,,
+14,Small - dairy,Microturbine,6.0,Carbon pricing,1.0,-0.67,-0.39971280241978296,0.2702871975802171,,
+14,Small - dairy,Microturbine,6.0,Carbon price repealed,1.0,-0.7,-0.33814382060007586,0.3618561793999241,,
+16,Medium - library,Microturbine,1.0,No carbon pricing,25.0,-5.0,-3.330291783183249,1.6697082168167512,,
+16,Medium - library,Microturbine,1.0,Carbon pricing,25.0,-4.9,-2.988973486108404,1.9110265138915965,,
+16,Medium - library,Microturbine,1.0,Carbon price repealed,25.0,-5.0,-2.5198054210009966,2.4801945789990034,,
+16,Medium - library,Microturbine,2.0,No carbon pricing,12.0,-3.05,-1.641164698430441,1.4088353015695587,,
+16,Medium - library,Microturbine,2.0,Carbon pricing,12.0,-3.0,-1.2264419063673204,1.7735580936326796,,
+16,Medium - library,Microturbine,2.0,Carbon price repealed,12.0,-3.1,-0.9422338613895426,2.1577661386104574,,
+16,Medium - library,Microturbine,3.0,No carbon pricing,8.0,-2.45,-1.106582419361048,1.3434175806389521,,
+16,Medium - library,Microturbine,3.0,Carbon pricing,8.0,-2.35,-0.669556404434024,1.680443595565976,,
+16,Medium - library,Microturbine,3.0,Carbon price repealed,8.0,-2.5,-0.44041455449382266,2.0595854455061775,,
+16,Medium - library,Microturbine,4.0,No carbon pricing,8.0,-3.0,-1.5506718484097908,1.4493281515902092,,
+16,Medium - library,Microturbine,4.0,Carbon pricing,8.0,-2.95,-1.1324473285583105,1.8175526714416896,,
+16,Medium - library,Microturbine,4.0,Carbon price repealed,8.0,-3.05,-0.8478476817087605,2.2021523182912395,,
+16,Medium - library,Microturbine,5.0,No carbon pricing,4.0,-1.0,0.20819704639959333,1.2081970463995932,,3.228010952465601
+16,Medium - library,Microturbine,5.0,Carbon pricing,4.0,-0.85,0.6945099266250709,1.544509926625071,,2.4163639404099415
+16,Medium - library,Microturbine,5.0,Carbon price repealed,4.0,-1.1,0.7774351299059585,1.8774351299059586,,2.3217975592341977
+16,Medium - library,Microturbine,6.0,No carbon pricing,3.0,-2.3,-0.9058875846936135,1.3941124153063864,,
+16,Medium - library,Microturbine,6.0,Carbon pricing,3.0,-2.2,-0.4816889346519853,1.718311065348015,,
+16,Medium - library,Microturbine,6.0,Carbon price repealed,3.0,-2.35,-0.25369504946688454,2.0963049505331157,,4.270570396596115
+16,Medium - library,Microturbine,7.0,No carbon pricing,2.0,-2.0,-0.8396399014759414,1.1603600985240585,,
+16,Medium - library,Microturbine,7.0,Carbon pricing,2.0,-1.9,-0.38518035458619837,1.5148196454138017,,
+16,Medium - library,Microturbine,7.0,Carbon price repealed,2.0,-2.1,-0.18774493554926955,1.9122550644507306,,5.718400947266423
+16,Medium - library,Microturbine,8.0,No carbon pricing,1.0,-0.75,0.4188277811729213,1.1688277811729213,,2.122710164712009
+16,Medium - library,Microturbine,8.0,Carbon pricing,1.0,-0.55,0.9051406613983989,1.4551406613983988,,1.675454584760574
+16,Medium - library,Microturbine,8.0,Carbon price repealed,1.0,-0.85,0.9880658646792865,1.8380658646792865,,1.6188901934029487
+16,Medium - library,Microturbine,9.0,No carbon pricing,1.0,-1.2,-0.07006894592018376,1.1299310540798162,,3.5226121793161767
+16,Medium - library,Microturbine,9.0,Carbon pricing,1.0,-1.1,0.40738761669409135,1.5073876166940914,,2.4360946680883098
+16,Medium - library,Microturbine,9.0,Carbon price repealed,1.0,-1.3,0.5392968092060207,1.839296809206021,,2.262945267163129
+18,Large - mixed-use complex,Gas turbine,,No carbon pricing,15000.0,-69.0,-11.913585911697716,57.086414088302284,,1.4393065196876091
+18,Large - mixed-use complex,Gas turbine,,Carbon pricing,15000.0,-60.0,4.4812515120148655,64.48125151201486,,1.1965310416600228
+18,Large - mixed-use complex,Gas turbine,,Carbon price repealed,15000.0,-64.0,7.792224951835105,71.79222495183511,,1.1652581966731672
+18,Large - mixed-use complex,Gas turbine,,No carbon pricing,16000.0,-62.0,-4.314110451976574,57.685889548023425,,1.2693031740076024
+18,Large - mixed-use complex,Gas turbine,,Carbon pricing,16000.0,-51.0,13.796247418170038,64.79624741817004,,1.068307117673832
+18,Large - mixed-use complex,Gas turbine,,Carbon price repealed,16000.0,-56.0,16.51426168938233,72.51426168938232,,1.051673017843176
+18,Large - mixed-use complex,Gas turbine,,No carbon pricing,17000.0,-56.0,0.2092780434530326,56.20927804345303,,1.1849300907425095
+18,Large - mixed-use complex,Gas turbine,,Carbon pricing,17000.0,-44.0,19.754502912788404,63.7545029127884,,1.0034913003250008
+18,Large - mixed-use complex,Gas turbine,,Carbon price repealed,17000.0,-50.0,22.16980335161516,72.16980335161516,,0.9932114655867703
+18,Large - mixed-use complex,Gas turbine,,No carbon pricing,18150.0,-53.0,-0.7536552142563602,52.24634478574364,1.5,1.196583010601218
+18,Large - mixed-use complex,Gas turbine,,Carbon pricing,18150.0,-40.0,19.448707352857234,59.448707352857234,1.3,1.0122678892771373
+18,Large - mixed-use complex,Gas turbine,,Carbon price repealed,18150.0,-47.0,22.076989392378444,69.07698939237844,1.6,1.0008476180598755
+18,Large - mixed-use complex,Gas turbine,,No carbon pricing,19000.0,-56.0,-5.287116959799852,50.71288304020015,,1.263661998046174
+18,Large - mixed-use complex,Gas turbine,,Carbon pricing,19000.0,-43.0,14.947169895933795,57.9471698959338,,1.0629699941524202
+18,Large - mixed-use complex,Gas turbine,,Carbon price repealed,19000.0,-50.0,18.08925858996281,68.08925858996281,,1.0456048254501753
+18,Large - mixed-use complex,Gas turbine,,No carbon pricing,20000.0,-61.0,-9.000963891436088,51.999036108563914,,1.3289252357797166
+18,Large - mixed-use complex,Gas turbine,,Carbon pricing,20000.0,-48.0,11.298772207887172,59.29877220788717,,1.1121324086982076
+18,Large - mixed-use complex,Gas turbine,,Carbon price repealed,20000.0,-55.0,14.867627745986558,69.86762774598655,,1.089180693044304
